@@ -131,6 +131,7 @@
     - neuroscience
 
 - type: article
+  id: "#kooku2"
   title: Operator-theoretic approach to the partial integration of randomly coupled phase oscillators
   authors:
     - thibeault-vincent
@@ -138,6 +139,8 @@
     - allard-antoine
     - desrosiers-patrick
   journal: "J. Phys.: Complex."
+  volume: 7
+  pages: 045013
   year: 2026
   arxiv: 2607.02617
   doi: 10.1088/2632-072X/aeb0ff
