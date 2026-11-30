@@ -41,6 +41,17 @@
 #   invited-presentation, oral-presentation, poster-presentation
 # Theses are not listed here: they are taken from the positions in data/team.yml.
 
+- type: article
+  title: Symmetry-driven embedding of networks in hyperbolic space
+  authors:
+    - lizotte-ariane
+    - Jean-Gabriel Young
+    - allard-antoine
+  year: 2026
+  arxiv: 2611.36674
+  keywords:
+    - network-geometry
+
 
 - type: article
   title: Comprehensive profiling of anaesthetised brain dynamics across phylogeny
