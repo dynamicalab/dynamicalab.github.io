@@ -42,6 +42,19 @@
 # Theses are not listed here: they are taken from the positions in data/team.yml.
 
 - type: article
+  title: Analytical prediction of correlations from connectivity in phase-oscillator networks
+  authors:
+    - legare-arthur
+    - legare-antoine
+    - desrosiers-patrick
+    - Nicolas Doyon
+  year: 2026
+  arxiv: 2612.02251
+  keywords:
+    - nonlinear-dynamics
+    - neuroscience
+
+- type: article
   title: How many dimensions do networks need? A minimum description length approach
   authors:
     - lizotte-ariane
