@@ -538,11 +538,15 @@
 
 
 - id: legare-arthur
-  name: Arthur Légaré
+  name: Arthur P. Légaré
   picture: legare-arthur.jpg
   email: arthur.legare.1@ulaval.ca
   positions:
     - role: MSc student
+  links:
+    gscholar: R3-BGl0AAAAJ 
+    github: arlegare
+    orcid: 0009-0006-2263-4356
 
 
 - id: lesage-jeremi
